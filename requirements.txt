@@ -1,5 +1,13 @@
 langchain
+langchain_community
 langchain-groq
+langchain-google-genai
+langchain-postgres
+psycopg[binary,pool]
+pgvector
 langgraph
 python-dotenv
 ipykernel
+beautifulsoup4
+pypdf
+ragatouille
