@@ -1,0 +1,19 @@
+# docker-compose.yml
+version: "3.9"
+
+services:
+  jupyter:
+    build: .
+    container_name: langchain-groq-jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/home/jovyan/notebooks
+      - ./src:/home/jovyan/src
+    env_file:
+      - .env
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+    command: start-notebook.py --NotebookApp.token='' --NotebookApp.password=''
+    # The empty token is for local development convenience.
+    # Always use a token in shared or production environments.
