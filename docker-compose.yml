@@ -10,6 +10,7 @@ services:
     volumes:
       - ./notebooks:/home/jovyan/notebooks
       - ./src:/home/jovyan/src
+      - ./.env:/home/jovyan/.env
     env_file:
       - .env
     environment:

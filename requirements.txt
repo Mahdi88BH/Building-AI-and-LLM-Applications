@@ -11,3 +11,5 @@ ipykernel
 beautifulsoup4
 pypdf
 ragatouille
+fpdf2
+markdown
